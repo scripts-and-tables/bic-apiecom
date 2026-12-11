@@ -1,3 +1,4 @@
+import os
 import requests
 import sqlite3
 import json
@@ -9,8 +10,8 @@ test='test'
 # api documentation
 # https://images.wbstatic.net/portal/education/Kak_rabotat'_s_servisom_statistiki.pdf?abc=1612952230000
 
-API_KEY = 'MjdiN2Q5YTEtYjk1Yy00YzZlLThmZWItNGQyNGE4Y2UxOTI2'
-# WB_API2 = '27b7d9a1-b95c-4c6e-8feb-4d24a8ce1926'
+# Wildberries statistics API key, read from the environment (never commit it)
+API_KEY = os.environ.get('WB_API_KEY')
 
 # DB_LOG = 'db_logs.db'
 DB_SALES = 'main_database.db'
